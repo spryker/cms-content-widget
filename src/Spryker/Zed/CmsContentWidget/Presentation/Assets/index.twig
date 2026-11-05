@@ -7,4 +7,10 @@
     };
 </script>
 <script src="{{ assetsPath('js/spryker-zed-cms-content-widget-main.js') }}"></script>
+{# The rich-text editor reads these with its own labels (Gui labels.ts); keys and English texts are the feature's context.label() calls. #}
+<script type="application/json" data-spryker-rich-text-editor-labels>{{ {
+    cmsContentWidget: 'Content widget' | trans
+} | json_encode(constant('JSON_HEX_TAG') b-or constant('JSON_HEX_AMP')) | raw }}</script>
 {%  endif %}
+{# Independent of the button: the rich-text feature also keeps stored Twig <div> blocks intact. #}
+<script src="{{ assetsPath('js/spryker-zed-cms-content-widget-rich-text.js') }}"></script>

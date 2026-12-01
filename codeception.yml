@@ -1,6 +1,7 @@
 namespace: SprykerTest
 include:
     - tests/SprykerTest/Zed/CmsContentWidget
+    - tests/SprykerTest/Yves/CmsContentWidget
 paths:
     tests: tests
     support: .
